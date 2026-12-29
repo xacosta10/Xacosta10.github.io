@@ -1,14 +1,20 @@
-# Xiara Acosta | LMS, Course Content, and Digital Learning Assets
+# Xiara Acosta | AI Literacy, Professional Learning, and Learning Design
 
 **View the live portfolio: [xiaraacosta.com](https://xiaraacosta.com/)**
 
-I build and maintain the online courses, web tutorials, videos, and digital files that learners depend on, and I make sure every piece is accurate, accessible, and easy to find. For more than 13 years at Nova Southeastern University (NSU), I have set up Canvas courses, prepared and published media, managed repository collections, and trained students, faculty, and staff. I am completing an M.S. in Data Analytics and Artificial Intelligence (December 2026), where I work with SQL, Python, Tableau, and Git.
+I design and facilitate learning that helps people use technology, including generative AI, with skill and good judgment. For more than 13 years at Nova Southeastern University (NSU), I have taught students, faculty, and staff in person and online, and I have built the Canvas courses, interactive tutorials, slides, guides, and videos behind that teaching. I completed an M.S. in Data Analytics and Artificial Intelligence in December 2026.
 
 This repository holds the source for my portfolio site, published with GitHub Pages.
 
 ## What's in the portfolio
 
-### LMS administration and course builds
+### AI literacy and professional learning
+- **[The Good, the Bad, and the Ugly of AI: What Educators Should Know Before Using It in Their Teaching](https://xiaraacosta.com/lec-ai-session-transcript.html).** A virtual faculty session at NSU's 2026 LEC Teaching and Learning Conference, built from real prompts run in Microsoft Copilot and checked by hand. Includes the [slides](https://xiaraacosta.com/lec-ai-session-slides.pdf) and full transcript.
+- **[The Good, the Bad, and the Ugly of AI: A Guide to Using AI Wisely](https://nsuworks.nova.edu/library_learn_all/135/).** The original student version of the session, with a recorded workshop and [slides](https://xiaraacosta.com/student-ai-workshop-slides.pdf).
+- **Adapting One Session for Two Audiences.** How the student workshop was rebuilt as professional learning for faculty while keeping its structure and core outcomes.
+- **How I use AI in my own work.** Where AI helps, where I don't rely on it, and how I disclose its use.
+
+### Canvas courses
 - **Learning SciVal: Faculty Development in Canvas.** A self-paced, six-module Canvas course that teaches NSU faculty to explore research activity, interpret scholarly metrics, and communicate research impact. Adapted from Elsevier's SciVal training and customized for NSU. *In development, launching January 2027.*
 - **UNIV 1000 Course Setup in Canvas.** Built the course structure, configured the gradebook (assignment groups, weights, grading schemes, rubrics), and reviewed the course against the syllabus.
 
@@ -26,14 +32,13 @@ Short, captioned screencasts that I script, record, and edit:
 - [How to Search for Articles](https://nsuworks.nova.edu/library_learn_all/49/) (co-created)
 
 ### Training and workshops
-- [The Good, the Bad, and the Ugly of AI](https://nsuworks.nova.edu/library_learn_all/135/), a student AI literacy workshop
+- **Video Editing Workshop and Guide.** A hands-on workshop built backward from what students needed to do afterward, taught to two classes every semester since Fall 2023, with its companion [guide](https://libguides.nova.edu/videoedit). After each round, 4 to 5 students book follow-up Adobe Creative Cloud appointments within two weeks.
 - [Narrative Data Visualization in Academia & Libraries](https://nsuworks.nova.edu/library_learn_all/129/)
 - [AI Assistants in Research Databases](https://nsuworks.nova.edu/library_learn_all/116/) (co-presented)
 - **English Café**, a recurring conversation program I created for adult speakers of other languages
 - **Online library workshops** for the College of Computing and Engineering: Introduction to the Library and Accessing Dissertations
 
 ### Learner guides
-- [Basic Look at Video Editing](https://libguides.nova.edu/videoedit), a beginner's guide to iMovie and Adobe Premiere Rush that grew into a recurring class workshop
 - [College of Computing, AI, and Cybersecurity](https://libguides.nova.edu/ccac), the subject guide I maintain as library liaison
 
 ### Visual and print design

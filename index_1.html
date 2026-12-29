@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xiara Acosta Portfolio</title>
+<meta name="description" content="Portfolio of Xiara Acosta: AI literacy professional learning for educators and students, facilitation, learning materials, Canvas course builds, and interactive web tutorials.">
+<!-- Link preview (texts, email, social media) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xiaraacosta.com/">
+<meta property="og:site_name" content="Xiara Acosta Portfolio">
+<meta property="og:title" content="Xiara Acosta Portfolio">
+<meta property="og:description" content="AI literacy, professional learning, and learning design: sessions for educators and students, facilitator-ready materials, Canvas courses, and interactive tutorials.">
+<meta property="og:image" content="https://xiaraacosta.com/profile.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Portrait of Xiara Acosta">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Xiara Acosta Portfolio">
+<meta name="twitter:image" content="https://xiaraacosta.com/profile.jpg">
+<link rel="apple-touch-icon" href="profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FAFAF7;
+    --ink: #1C2331;
+    --muted: #5A6170;
+    --green: #2F6B5E;
+    --gold: #A67C1F;
+    --rule: #DADDD6;
+    --tag: #EEF3F0;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  *, *::before, *::after { box-sizing: inherit; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Public Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.hero { padding: 4.5rem 0 3rem; border-bottom: 1px solid var(--rule); }
+  .hero h1 {
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    font-size: clamp(2.6rem, 7vw, 4.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+  }
+  .hero .role { font-size: 1.15rem; color: var(--green); font-weight: 600; margin: 0 0 1.25rem; }
+  .hero p.intro { max-width: 40rem; margin: 0 0 1.75rem; color: var(--ink); }
+  .contact { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; padding: 0; margin: 0; list-style: none; }
+  .contact a { color: var(--ink); font-weight: 600; text-decoration-color: var(--gold); text-underline-offset: 4px; text-decoration-thickness: 2px; }
+
+
+  .hero-grid { display: grid; grid-template-columns: 1fr 15rem; gap: 3rem; align-items: center; }
+  .portrait { width: 15rem; height: 15rem; border-radius: 50%; object-fit: cover; object-position: center 30%; border: 4px solid var(--paper); box-shadow: 0 0 0 1px var(--rule), 0 12px 28px rgba(28,35,49,0.12); }
+  @media (max-width: 760px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    .portrait { order: -1; width: 8.5rem; height: 8.5rem; }
+  }
+
+  nav.jump { padding: 1.25rem 0; border-bottom: 1px solid var(--rule); }
+  nav.jump ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.95rem; }
+  nav.jump a { color: var(--muted); text-decoration: none; }
+  nav.jump a:hover { color: var(--green); text-decoration: underline; }
+
+  section.group { padding: 3rem 0 1rem; }
+  section.group > h2 {
+    font-family: "Newsreader", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.9rem;
+    margin: 0 0 0.35rem;
+  }
+  section.group > p.lede { color: var(--muted); margin: 0 0 1.5rem; max-width: 42rem; }
+
+  /* Each project reads like a catalog record: format on the left, work on the right */
+  article.record {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 0.5rem 2rem;
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--rule);
+  }
+  .record .format { font-size: 0.9rem; color: var(--gold); font-weight: 600; line-height: 1.4; }
+  .record .format span { display: block; color: var(--muted); font-weight: 400; }
+  .record h3 {
+    font-family: "Newsreader", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.45rem;
+    line-height: 1.25;
+    margin: 0 0 0.5rem;
+  }
+  .record p { margin: 0 0 0.85rem; max-width: 42rem; }
+  .record p a { color: var(--green); font-weight: 600; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+  .skills { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .skills li { background: var(--tag); color: var(--green); font-size: 0.82rem; padding: 0.2rem 0.6rem; border-radius: 3px; }
+  a.view {
+    display: inline-block;
+    color: var(--paper);
+    background: var(--green);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+  }
+  a.view:hover { background: var(--ink); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+  .note { background: var(--tag); border-left: 4px solid var(--green); padding: 1rem 1.25rem; margin: 2.5rem 0 0; max-width: 46rem; }
+  .note p { margin: 0; }
+
+
+  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0 0 1.25rem; max-width: 42rem; }
+  .gallery figure { margin: 0; }
+  .gallery a.shot { display: block; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; height: 20rem; background: #fff; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .gallery figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  a.view.secondary { background: transparent; color: var(--green); border: 2px solid var(--green); padding: 0.4rem 0.9rem; }
+  a.view.secondary:hover { background: var(--tag); }
+  @media (max-width: 640px) { .gallery { grid-template-columns: 1fr; } .gallery a.shot { height: 16rem; } }
+
+  .gallery.single { grid-template-columns: minmax(0, 18rem); }
+  .gallery.single a.shot { height: auto; }
+  .gallery.single img { height: auto; }
+  .record h4 { font-size: 1.05rem; font-weight: 600; margin: 1.5rem 0 0.4rem; }
+  .bookmarks { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.75rem; max-width: 42rem; margin: 0.5rem 0 0.4rem; }
+  .bookmarks.pair { grid-template-columns: repeat(2, minmax(0, 7.5rem)); }
+  .bookmarks figure { margin: 0; }
+  .bookmarks a { display: block; border-radius: 4px; overflow: hidden; box-shadow: 0 0 0 1px var(--rule), 0 6px 14px rgba(28,35,49,0.08); background: #fff; }
+  .bookmarks img { width: 100%; height: auto; display: block; }
+  .bookmarks figcaption { font-size: 0.78rem; color: var(--muted); margin-top: 0.35rem; line-height: 1.3; }
+  .figcap { font-size: 0.85rem; color: var(--muted); margin: 0 0 1.25rem; max-width: 42rem; }
+  table.dist { border-collapse: collapse; width: 100%; max-width: 42rem; font-size: 0.92rem; margin: 0.25rem 0 1rem; }
+  table.dist th, table.dist td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--rule); }
+  table.dist th { color: var(--muted); font-weight: 600; font-size: 0.85rem; }
+  @media (max-width: 640px) { .bookmarks { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  .caps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 0 0 1rem; }
+  .cap { border: 1px solid var(--rule); border-top: 3px solid var(--gold); border-radius: 4px; padding: 1.1rem 1.25rem 1.2rem; background: var(--paper); }
+  .cap h3 { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.2rem; line-height: 1.25; margin: 0 0 0.45rem; }
+  .cap p { margin: 0 0 0.7rem; font-size: 0.97rem; }
+  .cap a { color: var(--green); font-weight: 600; font-size: 0.92rem; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+  .toolgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2rem; border-top: 1px solid var(--rule); padding-top: 1.5rem; }
+  .toolgrid h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.5rem; }
+  .toolgrid .skills { margin: 0; }
+  .toolgrid + .figcap { margin-top: 1.5rem; }
+  @media (max-width: 640px) { .caps, .toolgrid { grid-template-columns: 1fr; } }
+
+  .gallery.slides { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 46rem; }
+  .gallery.slides a.shot { height: auto; background: #0b1530; }
+  .gallery.slides img { height: auto; object-fit: contain; }
+  @media (max-width: 640px) { .gallery.slides { grid-template-columns: 1fr; } .gallery.slides a.shot { height: auto; } }
+  table.dist tbody th { text-align: left; font-weight: 600; color: var(--ink); font-size: 0.88rem; vertical-align: top; white-space: nowrap; padding-right: 1rem; }
+  table.dist td { vertical-align: top; }
+  @media (max-width: 640px) { table.dist tbody th { white-space: normal; width: 5.5rem; padding-right: 0.5rem; } table.dist th, table.dist td { padding: 0.45rem 0.35rem; font-size: 0.86rem; } }
+  ul.plain { margin: 0; padding-left: 1.1rem; }
+  ul.plain li { margin: 0 0 0.45rem; }
+  ul.plain a { color: var(--green); font-weight: 600; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+
+  footer { margin-top: 3rem; padding: 2rem 0 3rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.95rem; }
+  footer a { color: var(--ink); }
+
+  @media (max-width: 640px) {
+    header.hero { padding-top: 3rem; }
+    article.record { grid-template-columns: 1fr; gap: 0.35rem; }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #151A22; --ink: #E9EBEF; --muted: #A5ACB8; --green: #7CC2AF;
+      --gold: #D9B35C; --rule: #2C3440; --tag: #1F2A2A;
+    }
+    :root:not([data-theme="light"]) a.view { color: #151A22; }
+    :root:not([data-theme="light"]) a.view:hover { background: #E9EBEF; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Xiara Acosta</h1>
+      <p class="role">AI literacy, professional learning, and learning design</p>
+      <p class="intro">I design and facilitate learning that helps people use technology, including generative AI, with skill and good judgment. For more than 13 years at Nova Southeastern University, I have taught students, faculty, and staff in person and online, and I have built the Canvas courses, interactive tutorials, slides, guides, and videos behind that teaching. I completed an M.S. in Data Analytics and Artificial Intelligence in December 2026, so I come to AI from both the teaching side and the technical side.</p>
+      <ul class="contact">
+        <li><a href="mailto:xiara.acosta@gmail.com">xiara.acosta@gmail.com</a></li>
+      </ul>
+    </div>
+    <img class="portrait" src="profile.jpg" alt="Portrait of Xiara Acosta" width="640" height="640">
+  </div>
+</header>
+
+<nav class="jump" aria-label="Portfolio sections">
+  <div class="wrap">
+    <ul>
+      <li><a href="#ai-learning">AI literacy and professional learning</a></li>
+      <li><a href="#ai-approach">How I use AI</a></li>
+      <li><a href="#workshops">Training and workshops</a></li>
+      <li><a href="#canvas">Canvas courses</a></li>
+      <li><a href="#elearning">Web-based learning tools</a></li>
+      <li><a href="#videos">Video and media</a></li>
+      <li><a href="#repository">Digital repository</a></li>
+      <li><a href="#guides">Learner guides</a></li>
+      <li><a href="#design">Visual and print design</a></li>
+      <li><a href="#tools">Tools and skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section class="group" id="strengths" aria-labelledby="strengths-h">
+    <h2 id="strengths-h">What I bring</h2>
+    <p class="lede">Designing learning, delivering it, and building the materials that make it work.</p>
+    <div class="caps">
+      <div class="cap">
+        <h3>AI literacy and professional learning</h3>
+        <p>I design sessions that teach faculty and students to use generative AI with judgment. Every example comes from real prompts I ran and checked, and I adapt each session to its audience while keeping its outcomes intact.</p>
+        <a href="#ai-learning">See the AI sessions</a>
+      </div>
+      <div class="cap">
+        <h3>Facilitation, virtual and in person</h3>
+        <p>I teach more than 35 library instruction sessions and 3 to 4 workshops every semester, and I train colleagues and faculty on tools like SciVal, Pure, and AI. Live polls, the chat, and open Q&amp;A keep my sessions interactive.</p>
+        <a href="#workshops">See training and workshops</a>
+      </div>
+      <div class="cap">
+        <h3>Complete learning materials</h3>
+        <p>I build full packages, including slide decks, facilitator scripts, transcripts, learner guides, job aids, and self-paced Canvas courses, so a session can be delivered, revisited, and reused.</p>
+        <a href="#canvas">See courses and materials</a>
+      </div>
+      <div class="cap">
+        <h3>Learning technology and data</h3>
+        <p>I build and administer Canvas courses, code interactive tutorials in HTML, CSS, and basic JavaScript, publish captioned video, and work with SQL, Python, and Tableau from my M.S. program.</p>
+        <a href="#tools">See tools and skills</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" id="ai-learning">
+    <h2>AI literacy and professional learning</h2>
+    <p class="lede">One session, designed twice. I built The Good, the Bad, and the Ugly of AI for students first, then rebuilt it as professional learning for faculty.</p>
+
+    <article class="record">
+      <div class="format">Educator professional learning<span>Virtual conference session, November 2026</span></div>
+      <div>
+        <h3>The Good, the Bad, and the Ugly of AI: What Educators Should Know Before Using It in Their Teaching</h3>
+        <p>A 30-minute virtual session for faculty at Nova Southeastern University&rsquo;s 2026 LEC Teaching and Learning Conference, in the Digital Tools for Teaching, Learning, and Research track. It is not a tool tutorial or an argument for or against AI. It shows what generative AI actually produces when faculty hand it everyday course-prep tasks, and what to check before trusting it.</p>
+        <p>Every example came from real prompts I ran in Microsoft Copilot, NSU&rsquo;s approved AI tool, and I checked each output myself. I had planned to use staged examples of AI mistakes, but the real results were more useful because they were harder to spot. Copilot returned five real sources that never answered the question I asked, a quiz whose answer key hinged on one wrong word, and well-written feedback aimed at the wrong assignment. When I reran the feedback prompt with the assignment&rsquo;s purpose added, the feedback improved. The tool didn&rsquo;t get smarter. It got context, and that became the session&rsquo;s central lesson.</p>
+        <p>The session is built around two outcomes. Participants learn to sort a use of AI in their own course prep as helpful, flawed, or harmful, and to describe the privacy, disclosure, and academic integrity questions that come with using AI in teaching. It closes with FERPA and NSU&rsquo;s AI Governance Policy, a model syllabus line for disclosing AI use to students, and three questions to ask before any AI output reaches a course. I built three live polls around those outputs so educators could practice judging AI output for themselves. They track where the room starts, which errors participants would have caught on a quick read, and what they plan to change.</p>
+        <div class="gallery slides">
+          <figure>
+            <a class="shot" href="lec-ai-slide-sources.jpg"><img src="lec-ai-slide-sources.jpg" alt="Slide titled Example 3, Real Sources, Wrong Question, explaining that Copilot admitted it could not find studies on the topic, then gave five real sources on nearby topics with a confident recommendation." loading="lazy"></a>
+            <figcaption>Real sources that answered a different question</figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="lec-ai-slide-feedback.jpg"><img src="lec-ai-slide-feedback.jpg" alt="Slide titled Example 5, Take Two, One More Sentence, showing that adding the assignment's purpose to the prompt produced feedback that fit the assignment. The lesson reads, the fix was not a better tool, it was telling the tool what the assignment is for." loading="lazy"></a>
+            <figcaption>The same feedback prompt, with context added</figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="lec-ai-slide-questions.jpg"><img src="lec-ai-slide-questions.jpg" alt="Wrap-up slide listing three questions to ask before any AI output goes into a course. Did I verify every fact, source, and answer myself? Did I put any student data somewhere it should not be? Would I be comfortable if students knew exactly how this was made?" loading="lazy"></a>
+            <figcaption>Three questions to ask before using AI output</figcaption>
+          </figure>
+        </div>
+        <ul class="skills"><li>Faculty professional learning</li><li>Adult learners</li><li>Virtual facilitation</li><li>Live polling</li><li>Reviewing AI output</li><li>Responsible AI use</li><li>FERPA and data privacy</li></ul>
+        <div class="actions">
+          <a class="view" href="lec-ai-session-slides.pdf">View the slides (PDF)</a>
+          <a class="view secondary" href="lec-ai-session-transcript.html">Read the transcript</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Student workshop<span>Virtual, Fall 2026</span></div>
+      <div>
+        <h3>The Good, the Bad, and the Ugly of AI: A Guide to Using AI Wisely</h3>
+        <p>The original version of the session, built for students. It starts from one idea that runs through the whole workshop, that AI doesn&rsquo;t know things, it predicts them.</p>
+        <p>The good section shows five ways AI can genuinely help with studying, including a slide where AI explains peer review through football, Harry Potter, fashion, and Bad Bunny. The bad section covers hallucinated citations and compares the knowledge cutoffs that Claude, Gemini, ChatGPT, and Copilot report for themselves. The ugly section covers academic integrity, privacy, and documented cases of algorithmic bias in hiring, healthcare, and criminal justice.</p>
+        <p>An opening poll showed that every student present had used AI in the past week and had wondered whether its answer was true, and the workshop built on that skepticism. I designed the full package, including the facilitator script, slide deck, and a leadership-facing overview. The recording is published with captions and a transcript.</p>
+        <div class="gallery slides">
+          <figure>
+            <a class="shot" href="student-ai-slide-peer-review.jpg"><img src="student-ai-slide-peer-review.jpg" alt="Slide titled Explaining Peer Review as Modern Concepts, a four-column table where AI explains the peer review process using football, Harry Potter, fashion, and Bad Bunny." loading="lazy"></a>
+            <figcaption>AI meeting students where they are</figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="student-ai-slide-hallucination.jpg"><img src="student-ai-slide-hallucination.jpg" alt="Slide titled Hallucination Examples, listing five AI-generated article citations with realistic authors, journals, and DOIs, some of which do not exist." loading="lazy"></a>
+            <figcaption>Citations AI made up</figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="student-ai-slide-rule.jpg"><img src="student-ai-slide-rule.jpg" alt="Closing slide titled The One Rule to Remember. AI is most useful when it supports your thinking. AI is most dangerous when it replaces your thinking. Three reminders follow about using AI to think, verifying before citing, and checking the syllabus." loading="lazy"></a>
+            <figcaption>The one rule to remember</figcaption>
+          </figure>
+        </div>
+        <ul class="skills"><li>AI literacy</li><li>Student learning</li><li>Live polling</li><li>Facilitator materials</li><li>Accessibility</li></ul>
+        <div class="actions">
+          <a class="view" href="https://nsuworks.nova.edu/library_learn_all/135/">Watch the workshop</a>
+          <a class="view secondary" href="student-ai-workshop-slides.pdf">View the slides (PDF)</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Design note<span>Adapting for a new audience</span></div>
+      <div>
+        <h3>Adapting One Session for Two Audiences</h3>
+        <p>The faculty version kept the student version&rsquo;s structure and its core habit of verifying before trusting. Everything else was rebuilt around what instructors actually do with AI, so the examples, risks, and takeaways would match their work.</p>
+        <table class="dist">
+          <thead><tr><th scope="col"></th><th scope="col">Students</th><th scope="col">Faculty</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Central question</th><td>How do I use AI without letting it think for me?</td><td>What should I check before AI output reaches my students?</td></tr>
+            <tr><th scope="row">Examples</th><td>Studying, decoding jargon, made-up citations, and knowledge cutoffs across four tools</td><td>Discussion prompts, rubrics, sources, a quiz answer key, and feedback on student work</td></tr>
+            <tr><th scope="row">Risks covered</th><td>Academic integrity, privacy, and algorithmic bias</td><td>Student privacy under FERPA, disclosure to students, and equity</td></tr>
+            <tr><th scope="row">Takeaway</th><td>AI is most useful when it supports your thinking and most dangerous when it replaces it</td><td>Three questions to ask before any AI output goes into a course</td></tr>
+          </tbody>
+        </table>
+        <ul class="skills"><li>Audience analysis</li><li>Adapting existing content</li><li>Keeping outcomes consistent</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="ai-approach">
+    <h2>How I use AI in my own work</h2>
+    <p class="lede">Before I teach anyone about an AI tool, I test it on real teaching tasks and build the session around what it actually produces. In my own work, I use AI to reach a first draft and test ideas, and I keep the judgment calls for myself.</p>
+    <div class="toolgrid twocol">
+      <div>
+        <h3>Where AI helps me</h3>
+        <ul class="plain">
+          <li>Drafting video scripts, page text, and knowledge checks for my <a href="#canvas">Learning SciVal course</a>, which I check against the platform and revise before anything goes live</li>
+          <li>Generating examples and practice items I can judge just by reading them</li>
+          <li>Checking and improving my code. I used Claude Code to build and publish two iOS apps, Wannae and The Quiet Chapter: A Journey.</li>
+          <li>Creating illustrations under my creative direction, as in my <a href="#design">Library of Things bookmark campaign</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Where I don&rsquo;t rely on it</h3>
+        <ul class="plain">
+          <li>Facts, citations, and answer keys, which I verify myself</li>
+          <li>Anything with student or personal data, which stays out of AI tools</li>
+          <li>Deciding what learners need, which depends on knowing them and my institution</li>
+          <li>The final version of anything that reaches learners</li>
+        </ul>
+      </div>
+    </div>
+    <p class="figcap">When AI was part of making something, I say so, the same transparency I ask of faculty in my sessions.</p>
+  </section>
+
+  <section class="group" id="workshops">
+    <h2>Training and workshops</h2>
+    <p class="lede">I teach more than 35 library instruction sessions and 3 to 4 workshops every semester. Here are more of the sessions and programs I have designed for students, faculty, and community learners.</p>
+
+    <article class="record">
+      <div class="format">Workshop and guide<span>Two classes a semester since Fall 2023</span></div>
+      <div>
+        <h3>Video Editing Workshop and Guide</h3>
+        <p>It began with a faculty member who needed her students to make videos for class. I wanted students to leave able to edit a video on their own, credit the media they used, and know where to go when they got stuck, so I started with what they would need to do afterward and worked backward.</p>
+        <p>I wrote <a href="https://libguides.nova.edu/videoedit">Basic Look at Video Editing</a>, a step-by-step guide to iMovie and Adobe Premiere Rush with sections on copyright, citing media, and finding free-to-use images, video, and music. The guide grew into a hands-on workshop where students practice each step while I am there to help, and they keep the guide for when they work alone. I have also given video editing demonstrations for a COMP 1500 class and during a THEA 1500 tour of the Digital Media Lab and Makerspace.</p>
+        <p>To see whether it worked, I look at what students do next. After each round, 4 to 5 students book follow-up Adobe Creative Cloud appointments within two weeks, a sign they keep building their skills after the session ends. The faculty member also keeps bringing the workshop back each semester.</p>
+        <ul class="skills"><li>Backward design</li><li>Hands-on practice</li><li>Job aids</li><li>Software training</li><li>Evidence of learning</li></ul>
+        <a class="view" href="https://libguides.nova.edu/videoedit">Open the guide</a>
+      </div>
+    </article>
+
+
+    <article class="record">
+      <div class="format">Presentation<span>Spring 2026</span></div>
+      <div>
+        <h3>Narrative Data Visualization in Academia &amp; Libraries</h3>
+        <p>Shows how to translate complex research metrics into clear, visual stories that support assessment, reporting, and decision-making for administrative and external audiences. Published with closed captions.</p>
+        <ul class="skills"><li>Data storytelling</li><li>Technical to non-technical translation</li><li>Captioning</li></ul>
+        <a class="view" href="https://nsuworks.nova.edu/library_learn_all/129/">Watch the presentation</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Workshop<span>Co-presented, Fall 2025</span></div>
+      <div>
+        <h3>AI Assistants in Research Databases</h3>
+        <p>Explores the AI research assistants built into Web of Science and ProQuest, and how they can speed up literature reviews while keeping the researcher in control. Published with closed captions and audio.</p>
+        <ul class="skills"><li>Software training</li><li>AI tools</li><li>Faculty audience</li></ul>
+        <a class="view" href="https://nsuworks.nova.edu/library_learn_all/116/">Watch the workshop</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Learning program<span>October 2024 to 2026</span></div>
+      <div>
+        <h3>English Caf&eacute;</h3>
+        <p>A free, recurring program I created and facilitated for adult speakers of other languages to practice reading, writing, and conversation in English in a relaxed, welcoming setting. The program met twice a month at the Alvin Sherman Library with 2 to 10 attendees per session, and I created new materials and activities for every session.</p>
+        <p>To strengthen the curriculum, I worked with Broward County Library staff on its structure and on recommended resources, a natural fit with my <a href="#certifications">TEFL training</a>.</p>
+        <div class="gallery single">
+          <figure>
+            <a class="shot" href="english-cafe-flyer.jpg"><img src="english-cafe-flyer.jpg" alt="English Caf&eacute; flyer: starting October 2024, practice reading, writing, and conversational skills for speakers of other languages, first and third Monday of every month, 6 to 7 p.m., second floor, room 2053, Alvin Sherman Library."></a>
+            <figcaption>Program flyer. Tap to view full size.</figcaption>
+          </figure>
+        </div>
+        <ul class="skills"><li>Program design</li><li>Adult learners</li><li>Language learning</li><li>Curriculum development</li></ul>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Online workshops<span>Liaison instruction</span></div>
+      <div>
+        <h3>Online Library Workshops for the College of Computing and Engineering</h3>
+        <p>Two live online workshops I delivered as library liaison to NSU&rsquo;s College of Computing and Engineering (now the College of Computing, AI, and Cybersecurity). <em>Introduction to the Library</em> oriented students to the library&rsquo;s resources and services, and <em>Accessing Dissertations</em> showed them how to find and access dissertations for their own research.</p>
+        <ul class="skills"><li>Online instruction</li><li>Liaison partnership</li><li>Research skills</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="canvas">
+    <h2>Canvas courses</h2>
+    <p class="lede">Self-paced and instructor-led courses I have built, configured, and checked in Canvas LMS.</p>
+
+    <article class="record">
+      <div class="format">Canvas course<span>In development, launching January 2027</span></div>
+      <div>
+        <h3>Learning SciVal: Faculty Development in Canvas</h3>
+        <p>Learning SciVal is a self-paced Canvas course designed to help Nova Southeastern University faculty explore research activity, interpret scholarly metrics, and communicate research impact. Its six-module framework covers platform navigation, research metrics, institutional analysis, researcher profiles and groups, reporting, and responsible use of SciVal.</p>
+        <p>My work focuses on adapting Elsevier&rsquo;s SciVal training resources for NSU faculty through a revised course outline, customized homepage, university branding, and practical learning goals. The course pairs instructional content with practice activities, discussions, knowledge checks, and quizzes to support application.</p>
+        <p>I use Claude to help draft video scripts, page text, and knowledge checks. I decide what faculty need, check every draft against the platform, record the videos myself, and revise based on a colleague&rsquo;s feedback. Some decisions depend on knowing NSU. Elsevier&rsquo;s original course covered steps in Scopus, which NSU doesn&rsquo;t subscribe to, so I took them out.</p>
+        <p>The design emphasizes clear navigation, flexible participation, and connections to faculty research needs, including examining collaboration patterns and preparing research summaries. It also encourages learners to interpret metrics in context and alongside professional judgment.</p>
+        <div class="gallery">
+          <figure>
+            <a class="shot" href="scival-homepage.jpg"><img src="scival-homepage.jpg" alt="Canvas course homepage for Learning SciVal with an NSU-branded banner, a welcome message, six learning goals, time estimate, and linked module descriptions."></a>
+            <figcaption>Custom course homepage. Tap to view full size.</figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="scival-modules.jpg"><img src="scival-modules.jpg" alt="Canvas modules page showing a course introduction with a baseline survey, then sequenced modules with lessons, a knowledge check after each lesson, discussions, module quizzes, and prerequisites."></a>
+            <figcaption>Module structure with prerequisites and knowledge checks. Tap to view full size.</figcaption>
+          </figure>
+        </div>
+        <ul class="skills">
+          <li>Canvas course administration</li><li>Module sequencing and prerequisites</li><li>Quizzes and knowledge checks</li><li>Video and image assets</li><li>Adapting vendor content</li><li>AI-assisted drafting</li><li>Faculty audience</li>
+        </ul>
+        <div class="actions">
+          <a class="view" href="scival-course-outline.pdf">View the course outline (PDF)</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Course build<span>First-year seminar, UNIV 1000</span></div>
+      <div>
+        <h3>UNIV 1000 Course Setup in Canvas</h3>
+        <p>When I taught UNIV 1000, NSU&rsquo;s first-year seminar, I set up the Canvas course myself. I built the course structure, configured the gradebook with assignment groups, weights, grading schemes, and rubrics, and reviewed every assignment and due date against the syllabus so students saw accurate information from the first day.</p>
+        <ul class="skills"><li>Gradebook configuration</li><li>Rubrics</li><li>Course quality review</li><li>Syllabus alignment</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="elearning">
+    <h2>Web-based learning tools</h2>
+    <p class="lede">Self-paced tools I designed, coded in HTML, CSS, and JavaScript, and publish on GitHub Pages.</p>
+
+    <article class="record">
+      <div class="format">Self-paced tutorial<span>COMP 1500 course</span></div>
+      <div>
+        <h3>Evaluate Sources with CARDIO</h3>
+        <p>A self-paced tutorial that teaches computing students to judge whether a source is credible, using the six CARDIO criteria: Currency, Authority, Relevance, Documentation, Information Type, and Objectivity. Learners work through one criterion at a time using a real practice article, answer guided reflection prompts, and complete a knowledge check before they can move on.</p>
+        <p>The module opens with visual primers on the information cycle and peer review, embeds a video on lateral reading, and ends by sending learners to the required course quiz, so the practice and the graded assessment stay aligned.</p>
+        <p>Behind the scenes, the page loads its images as separate files with simple, consistent names. GitHub Pages treats file names as case-sensitive, so a clear naming system keeps every image loading correctly.</p>
+        <ul class="skills">
+          <li>Knowledge checks</li><li>Assessment alignment</li><li>Asset file naming</li><li>GitHub Pages</li><li>HTML/CSS/JS</li>
+        </ul>
+        <a class="view" href="https://xiaraacosta.com/CARDIO/">Open the CARDIO tutorial</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Interactive tool<span>Guided job aid</span></div>
+      <div>
+        <h3>Database Keyword Search Builder</h3>
+        <p>A six-step guided tool that turns a vague research idea into a working database search. Learners define their topic (What), angle (Why), and population (Who), see those pieces combine into a research question, add synonyms, and receive ready-to-paste search strings formatted for both multi-box databases and single-box search engines.</p>
+        <p>It breaks a technical skill that often overwhelms beginners into small, confident steps. Many students arrive without any database instruction and search in full sentences, so I use the tool at the reference desk to reinforce what we teach in class.</p>
+        <p>I built the interactivity in JavaScript: step-by-step navigation, a live summary of the learner&rsquo;s search terms, automatic AND/OR query building, and copy-to-clipboard buttons.</p>
+        <ul class="skills">
+          <li>JavaScript</li><li>Performance support</li><li>Step-by-step scaffolding</li><li>Plain-language design</li><li>HTML/CSS</li>
+        </ul>
+        <a class="view" href="https://xiaraacosta.com/asl-database-search-builder/">Open the Search Builder</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="videos">
+    <h2>Video and media</h2>
+    <p class="lede">Short, task-focused screencasts for students and the public. I script, record, edit, caption, and publish each one, with scripts or transcripts alongside.</p>
+
+    <article class="record">
+      <div class="format">Screencast<span>2026 update</span></div>
+      <div>
+        <h3>How to Use Advanced Search in the Catalog</h3>
+        <p>Shows learners how to use filters in the library catalog to find books, ebooks, video games, and DVDs more efficiently. Published with a script and closed captions.</p>
+        <ul class="skills"><li>Scriptwriting</li><li>Screen recording</li><li>Captioning</li></ul>
+        <a class="view" href="https://nsuworks.nova.edu/library_learn_all/11/">Watch the video</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Screencast<span>2026</span></div>
+      <div>
+        <h3>How to Reserve a Study Room</h3>
+        <p>A step-by-step walkthrough of the online room reservation system. Published with closed captions and a full transcript.</p>
+        <ul class="skills"><li>Process walkthrough</li><li>Captioning</li><li>Transcript</li></ul>
+        <a class="view" href="https://nsuworks.nova.edu/library_learn_all/133/">Watch the video</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Screencast<span>Co-created, 2026 update</span></div>
+      <div>
+        <h3>How to Search for Articles</h3>
+        <p>Demonstrates how to search library databases for scholarly articles using keywords, then apply filters to refine results. Published with a script and closed captions.</p>
+        <ul class="skills"><li>Software training</li><li>Scriptwriting</li><li>Captioning</li></ul>
+        <a class="view" href="https://nsuworks.nova.edu/library_learn_all/49/">Watch the video</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="repository">
+    <h2>Digital repository</h2>
+    <p class="lede">Publishing and organizing digital content so people can find it and link to it for years.</p>
+
+    <article class="record">
+      <div class="format">Institutional repository<span>bepress Digital Commons</span></div>
+      <div>
+        <h3>NSUWorks</h3>
+        <p>I work in NSUWorks, Nova Southeastern University&rsquo;s institutional repository built on bepress Digital Commons. I upload and manage items, set up new collections and journals, and help faculty and staff authors submit their work, so each item lands in the right collection with its files and description complete.</p>
+        <p>The videos and recorded workshops on this page are published there, which gives each one a stable, shareable link.</p>
+        <ul class="skills"><li>Digital asset management</li><li>Collection and journal setup</li><li>Author support</li><li>Publishing workflows</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="guides">
+    <h2>Learner guides</h2>
+    <p class="lede">Reference guides that learners return to on their own. My video editing guide appears with its workshop under <a href="#workshops">Training and workshops</a>.</p>
+
+
+    <article class="record">
+      <div class="format">Subject guide<span>Faculty and students</span></div>
+      <div>
+        <h3>College of Computing, AI, and Cybersecurity</h3>
+        <p>The resource hub I maintain as liaison to NSU's College of Computing, AI, and Cybersecurity. It brings together databases, statistical software access, LinkedIn Learning, journals, ebooks, and library services for students and faculty.</p>
+        <ul class="skills"><li>SME collaboration</li><li>Content curation</li><li>Ongoing maintenance</li></ul>
+        <a class="view" href="https://libguides.nova.edu/ccac">Open the guide</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="design">
+    <h2>Visual and print design</h2>
+    <p class="lede">Print pieces that help people discover library resources and keep learning after a session ends.</p>
+
+    <article class="record">
+      <div class="format">Outreach campaign<span>Featured project, 2026</span></div>
+      <div>
+        <h3>Library of Things: Collectible Bookmark Campaign</h3>
+        <p>Most people think of an academic library as books, databases, and study space. To show students and visitors everything else they can borrow, I created a series of six collectible bookmarks for the Alvin Sherman Library&rsquo;s Library of Things, each featuring a different item, from power banks and graphing calculators to science models and an office supply kit.</p>
+
+        <h4>The concept</h4>
+        <p>Instead of a standard informational handout, I borrowed ideas from trading cards and sticker collections. Each bookmark is numbered, No. 1 through 6, and gives its item playful &ldquo;stats&rdquo; and a &ldquo;special ability,&rdquo; so the set feels like something worth keeping and completing. The back of every bookmark carries the practical message: what the Library of Things offers and where to explore the collection.</p>
+
+        <h4>Design process</h4>
+        <p>I set the creative direction for a soft, storybook-style look: pastel colors, rounded characters, simple backgrounds, NSU branding, and a recurring shark plushie mascot. The original Power Bank artwork became the reference for the whole series. When later concepts drifted toward a more realistic or anime-like style, I brought them back to that original direction, choosing consistency over complexity and recognizability over realism.</p>
+        <p>The illustrations were created with generative AI image tools under my direction. I wrote and refined the prompts, compared versions, and rejected anything that broke the established style, then laid out each bookmark with its item stats, special ability, and call to action. Treating AI as a design tool, rather than letting it set the look, is what kept six separate images reading as one collection.</p>
+
+        <div class="bookmarks">
+          <figure>
+            <a href="lot-bookmark-1.jpg"><img src="lot-bookmark-1.jpg" alt="Bookmark No. 1, Power Bank: storybook-style illustration of a student walking past the Alvin Sherman Library charging her phone from a pink power bank, with item stats, a special ability, and the link lib.nova.edu/lot." loading="lazy"></a>
+            <figcaption>No. 1<br>Power Bank</figcaption>
+          </figure>
+          <figure>
+            <a href="lot-bookmark-2.jpg"><img src="lot-bookmark-2.jpg" alt="Bookmark No. 2, Graphing Calculator: storybook-style illustration of a student solving math problems at a desk with a graphing calculator, with item stats, a special ability, and the link lib.nova.edu/lot." loading="lazy"></a>
+            <figcaption>No. 2<br>Graphing Calculator</figcaption>
+          </figure>
+          <figure>
+            <a href="lot-bookmark-3.jpg"><img src="lot-bookmark-3.jpg" alt="Bookmark No. 3, Wired Earbuds: storybook-style illustration of a student studying in the library while listening through wired earbuds, with item stats, a special ability, and the link lib.nova.edu/lot." loading="lazy"></a>
+            <figcaption>No. 3<br>Wired Earbuds</figcaption>
+          </figure>
+          <figure>
+            <a href="lot-bookmark-4.jpg"><img src="lot-bookmark-4.jpg" alt="Bookmark No. 4, Whiteboards: storybook-style illustration of two students planning their studying on a small whiteboard, with item stats, a special ability, and the link lib.nova.edu/lot." loading="lazy"></a>
+            <figcaption>No. 4<br>Whiteboards</figcaption>
+          </figure>
+          <figure>
+            <a href="lot-bookmark-5.jpg"><img src="lot-bookmark-5.jpg" alt="Bookmark No. 5, Scientific Models &amp; Kits: storybook-style illustration of two students exploring a cell model kit together, with item stats, a special ability, and the link lib.nova.edu/lot." loading="lazy"></a>
+            <figcaption>No. 5<br>Scientific Models &amp; Kits</figcaption>
+          </figure>
+          <figure>
+            <a href="lot-bookmark-6.jpg"><img src="lot-bookmark-6.jpg" alt="Bookmark No. 6, Office Supply Kit: storybook-style illustration of a student checking out an office supply kit at the circulation desk, with item stats, a special ability, and the link lib.nova.edu/lot." loading="lazy"></a>
+            <figcaption>No. 6<br>Office Supply Kit</figcaption>
+          </figure>
+        </div>
+        <p class="figcap">The full collection. Tap any bookmark to view it full size.</p>
+
+        <h4>Getting students to explore</h4>
+        <p>Rather than stacking all six designs at one desk, I split them across three service points, two per desk, so collecting the full set means visiting different parts of the library and meeting the staff there.</p>
+        <table class="dist">
+          <thead><tr><th scope="col">Service point</th><th scope="col">Bookmarks</th></tr></thead>
+          <tbody>
+            <tr><td>Public Community Services</td><td>No. 1 Power Bank, No. 6 Office Supply Kit</td></tr>
+            <tr><td>Circulation</td><td>No. 2 Graphing Calculator, No. 4 Whiteboards</td></tr>
+            <tr><td>Academic Reference Services</td><td>No. 3 Wired Earbuds, No. 5 Scientific Models &amp; Kits</td></tr>
+          </tbody>
+        </table>
+        <p>I also planned the physical display at the Academic Reference Services suite entrance and coordinated with staff to keep the bookmarks organized and available.</p>
+
+        <div class="bookmarks pair">
+          <figure>
+            <a href="lot-bookmark-back.jpg"><img src="lot-bookmark-back.jpg" alt="Back of the bookmarks: Forgot your charger, calculator, headphones, poncho, or study supplies? The Library of Things has your back. Explore the collection at lib.nova.edu/lot." loading="lazy"></a>
+            <figcaption>Shared back, color-matched to each front</figcaption>
+          </figure>
+        </div>
+
+        <ul class="skills"><li>Creative direction</li><li>AI-assisted design</li><li>Prompt writing</li><li>Design iteration</li><li>Gamification</li><li>User-centered design</li><li>Visual branding</li><li>Distribution planning</li></ul>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Print job aid<span>Two-sided bookmark</span></div>
+      <div>
+        <h3>Online Resources Bookmark</h3>
+        <p>A two-sided bookmark that introduces the library&rsquo;s digital collections. The <em>Read Online</em> side covers cloudLibrary, Comics Plus, and Flipster, with app store badges so readers can download the apps right away. The <em>Learn Online</em> side covers LinkedIn Learning and LearningExpress Library and points to lib.nova.edu/online.</p>
+        <p>I designed it as a take-away for library instruction sessions and the reference desks, giving each resource a one-line, plain-language description so learners know what it is for at a glance.</p>
+        <div class="bookmarks pair">
+          <figure>
+            <a href="online-bookmark-front.jpg"><img src="online-bookmark-front.jpg" alt="Read Online side: cloudLibrary for eBooks and eAudiobooks, Comics Plus for digital comics, graphic novels, and manga, and Flipster for digital magazines, with App Store and Google Play badges." loading="lazy"></a>
+            <figcaption>Read Online</figcaption>
+          </figure>
+          <figure>
+            <a href="online-bookmark-back.jpg"><img src="online-bookmark-back.jpg" alt="Learn Online side: LinkedIn Learning for expert-led online courses and video tutorials, and LearningExpress Library for practice tests, quizzes, tutorials, and flashcards, with the link lib.nova.edu/online." loading="lazy"></a>
+            <figcaption>Learn Online</figcaption>
+          </figure>
+        </div>
+        <ul class="skills"><li>Job aid design</li><li>Plain-language writing</li><li>Visual hierarchy</li><li>Print design</li></ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" id="tools">
+    <h2>Tools and skills</h2>
+    <p class="lede">The platforms and tools I use in my work and graduate program.</p>
+    <div class="toolgrid">
+      <div>
+        <h3>Learning platforms and systems</h3>
+        <ul class="skills"><li>Canvas LMS (sub-account admin)</li><li>Canvas Outcomes and rubrics</li><li>Canvas New Analytics</li><li>NSUWorks / bepress Digital Commons</li><li>LibGuides</li><li>LibAnswers and LibChat</li><li>Pure research information system</li></ul>
+      </div>
+      <div>
+        <h3>Media and design</h3>
+        <ul class="skills"><li>Adobe Photoshop</li><li>Adobe Premiere Pro</li><li>Adobe Audition</li><li>Premiere Rush and iMovie</li><li>Camtasia</li><li>Canva</li><li>PowerPoint (advanced)</li><li>Captions and transcripts</li></ul>
+      </div>
+      <div>
+        <h3>Web and development</h3>
+        <ul class="skills"><li>HTML and CSS</li><li>JavaScript (basic)</li><li>Git and GitHub</li><li>GitHub Pages</li><li>Custom domain and DNS setup (Cloudflare)</li></ul>
+      </div>
+      <div>
+        <h3>Data and analytics</h3>
+        <ul class="skills"><li>SQL</li><li>Python (scikit-learn, Plotly)</li><li>Tableau</li><li>Excel (intermediate)</li><li>Usage statistics reporting</li></ul>
+      </div>
+      <div>
+        <h3>Productivity and collaboration</h3>
+        <ul class="skills"><li>Microsoft 365 (Outlook, Forms, SharePoint)</li><li>Google Workspace and Google Forms</li><li>Zoom, including polls</li><li>Trello</li><li>SignUpGenius</li></ul>
+      </div>
+      <div>
+        <h3>AI tools</h3>
+        <ul class="skills"><li>Claude and Claude Code</li><li>Microsoft Copilot</li><li>ChatGPT</li><li>Google Gemini</li><li>NotebookLM</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" id="certifications">
+    <h2>Certifications</h2>
+    <p class="lede">Credentials in security, research analytics, language teaching, and STEM education.</p>
+
+    <article class="record">
+      <div class="format">Certification<span>Earned October 2026</span></div>
+      <div>
+        <h3>TestOut Security Pro</h3>
+        <p>A CompTIA TestOut certification earned through a 100% performance-based exam. Instead of multiple-choice questions, the exam requires completing hands-on tasks in simulated environments, showing practical skill in essential elements of computer and network security.</p>
+        <p>It covers access control and identity management, cryptography, policies and security awareness, physical security, perimeter, network, host, application, and data defenses, and security assessments and audits.</p>
+        <ul class="skills">
+          <li>Access control and identity</li><li>Cryptography</li><li>Network and host defenses</li><li>Data and application security</li><li>Assessments and audits</li>
+        </ul>
+        <a class="view" href="https://certification.platform.comptia.org/verifycert/6-3C6-HVN9P">Verify the certificate</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Certification<span>Earned April 2026</span></div>
+      <div>
+        <h3>SciVal Certification Program</h3>
+        <p>Elsevier&rsquo;s certification program for SciVal, its research analytics platform for exploring research activity, benchmarking performance, and finding collaboration opportunities using scholarly metrics.</p>
+        <p>This certification is the foundation for <a href="#canvas">Learning SciVal</a>, the Canvas course I am adapting from Elsevier&rsquo;s training to teach NSU faculty how to use SciVal with their own research data.</p>
+        <ul class="skills">
+          <li>Research analytics</li><li>Scholarly metrics</li><li>Benchmarking</li><li>Elsevier SciVal</li>
+        </ul>
+        <a class="view" href="scival-certificate.pdf">View the certificate (PDF)</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Certification<span>Earned October 2021</span></div>
+      <div>
+        <h3>120-Hour TEFL Certification</h3>
+        <p>An accredited 120-hour Teaching English as a Foreign Language course from Let&rsquo;s TEFL, accredited by the World TEFL Accrediting Commission (WTEFLAC). It covers the full range of skills needed for the ESL classroom, from grammar and the four language skills to lesson planning and assessment.</p>
+        <p>The course trained me to teach young learners, teenagers, and adults, adapt to different learning styles, check for understanding, and keep learners motivated, skills that carry over to designing instruction for diverse learners.</p>
+        <ul class="skills">
+          <li>Lesson planning</li><li>Teaching methodologies</li><li>Learning styles</li><li>Checking for understanding</li><li>Classroom management</li>
+        </ul>
+        <a class="view" href="tefl-certificate.pdf">View the certificate (PDF)</a>
+      </div>
+    </article>
+
+    <article class="record">
+      <div class="format">Professional development<span>September 2017</span></div>
+      <div>
+        <h3>NASA Lunar and Meteorite Sample Certification</h3>
+        <p>A six-hour educator professional development certification offered through the NASA Educator Professional Development Collaborative (EPDC) and Texas State University&rsquo;s LBJ Institute for STEM Education and Research.</p>
+        <p>The training certifies educators to use NASA&rsquo;s lunar and meteorite sample disks in teaching and outreach.</p>
+        <ul class="skills">
+          <li>STEM education</li><li>Hands-on learning</li><li>Educator professional development</li>
+        </ul>
+        <a class="view" href="nasa-lunar-certificate.pdf">View the certificate (PDF)</a>
+      </div>
+    </article>
+  </section>
+
+  <div class="note">
+    <p>Accessibility is built into my process. Every video here is published with closed captions, and most include a script or transcript.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Xiara Acosta, South Florida. Open to remote roles. <a href="mailto:xiara.acosta@gmail.com">xiara.acosta@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
